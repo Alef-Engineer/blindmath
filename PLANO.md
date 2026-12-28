@@ -1,6 +1,5 @@
 # BlindMath — Plano de implementação
 
-> **Este arquivo é a fonte de verdade do projeto.** Se a conversa acabar (tokens/contexto), abra um chat novo, anexe **só este arquivo** (+ o arquivo da fase atual, se precisar) e use o *Prompt de retomada* no fim.
 
 ## STATUS (atualize ao fim de cada fase)
 
