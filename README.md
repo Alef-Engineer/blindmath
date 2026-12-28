@@ -145,4 +145,7 @@ pio run -e smoke -t upload
 
 Projeto desenvolvido em equipe no 1º semestre de Engenharia da Computação na Universidade Federal do Pará (UFPA).
 
+* **Atuação de Alef Santos:** Desenvolvimento do firmware em C++/Python, com foco principal no subsistema de áudio — abrangendo o pipeline de geração dos clipes de voz em pt-BR (`gTTS` + `ffmpeg` em WAV 16 kHz/mono/16-bit no LittleFS), a reprodução digital via barramento I2S (`MAX98357A`) com fila de clipes em task FreeRTOS e interrupção imediata da fala ao pressionar teclas, além da integração da narração numérica à lógica da calculadora.
+Projeto desenvolvido em equipe no 1º semestre de Engenharia da Computação na Universidade Federal do Pará (UFPA).
+
 * **Atuação de Alef Santos:** `[descreva aqui em 1–2 frases exatamente o que você fez — ex.: prototipagem de hardware/teclas Braille 3D, validação em bancada, lógica/testes ou documentação técnica do projeto]`.
